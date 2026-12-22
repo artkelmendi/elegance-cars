@@ -1,0 +1,29 @@
+1:"$Sreact.fragment"
+3:"/elegance-cars/_next/static/chunks/12zzghlqdi8c5.js"
+4:"/elegance-cars/_next/static/chunks/0370mo-xoqlh7.js"
+5:I[40253,["$3","$4"],"Shell"]
+6:I[39756,["$3","$4"],"default"]
+7:I[37457,["$3","$4"],"default"]
+8:"/elegance-cars/_next/static/chunks/20lsyyi9cmzkp.js"
+9:I[36768,["$3","$4","$8"],"default"]
+d:I[47257,["$3","$4"],"ClientPageRoot"]
+10:I[97367,["$3","$4"],"OutletBoundary"]
+11:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$3","$4"],"$13"]
+16:"MetadataBoundary"
+17:I[97367,["$3","$4"],"$16"]
+19:I[68027,["$3","$4"],"default",1]
+:HL["/elegance-cars/_next/static/chunks/360fg5ha8ohjv.css","style"]
+2:["$","style",null,{"children":".wall{display:none!important}"}]
+b:X
+c:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$Ld",null,{"Component":"$9","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@e","$@f"]}}],[["$","script","script-0",{"src":"/elegance-cars/_next/static/chunks/20lsyyi9cmzkp.js","async":true,"nonce":"$undefined"}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":false,"v":null}}]]
+a:[["children",{"s":"/_not-found","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qc"}]]
+0:{"P":null,"c":["","_not-found",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/elegance-cars/_next/static/chunks/360fg5ha8ohjv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/elegance-cars/_next/static/chunks/12zzghlqdi8c5.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/elegance-cars/_next/static/chunks/0370mo-xoqlh7.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"sq","className":"iyTYda_variable","children":["$","body",null,{"children":[["$","noscript",null,{"children":"$2"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"AutoDealer\",\"name\":\"Elegance Cars\",\"telephone\":\"+383 44 52 52 66\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Pestovë\",\"addressLocality\":\"Vushtrri\",\"postalCode\":\"42000\",\"addressCountry\":\"XK\"},\"sameAs\":[\"https://www.instagram.com/autoelegancecars/\"]}"}}],["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L9",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L14",null,{"children":"$L15"}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":"$L18"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$19",[["$","link","0",{"rel":"stylesheet","href":"/elegance-cars/_next/static/chunks/360fg5ha8ohjv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"1T-UE9i4qtNBtJpTg7tcg"}
+b:C
+e:{}
+f:"$c:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+15:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0c0d10"}]]
+1a:I[27201,["$3","$4"],"IconMark"]
+12:null
+18:[["$","title","0",{"children":"Elegance Cars | Auto sallon në Pestovë, Vushtrri"}],["$","meta","1",{"name":"description","content":"Vetura nga Gjermania, Zvicra, Finlanda dhe Suedia, gati në Pestovë, Vushtrri. Audi, Mercedes-Benz, Volkswagen, Škoda, Lamborghini."}],["$","meta","2",{"property":"og:title","content":"Elegance Cars | Auto sallon në Pestovë, Vushtrri"}],["$","meta","3",{"property":"og:description","content":"Vetura nga Gjermania, Zvicra, Finlanda dhe Suedia, gati në Pestovë, Vushtrri. Audi, Mercedes-Benz, Volkswagen, Škoda, Lamborghini."}],["$","meta","4",{"property":"og:site_name","content":"Elegance Cars"}],["$","meta","5",{"property":"og:locale","content":"sq_AL"}],["$","meta","6",{"property":"og:image","content":"https://artkelmendi.github.io/elegance-cars/og.jpg"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","9",{"name":"twitter:title","content":"Elegance Cars | Auto sallon në Pestovë, Vushtrri"}],["$","meta","10",{"name":"twitter:description","content":"Vetura nga Gjermania, Zvicra, Finlanda dhe Suedia, gati në Pestovë, Vushtrri. Audi, Mercedes-Benz, Volkswagen, Škoda, Lamborghini."}],["$","meta","11",{"name":"twitter:image","content":"https://artkelmendi.github.io/elegance-cars/og.jpg"}],["$","link","12",{"rel":"icon","href":"/elegance-cars/icon.svg?icon.2q6v4gyq-9_52.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","13",{}]]

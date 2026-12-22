@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+3:"/elegance-cars/_next/static/chunks/12zzghlqdi8c5.js"
+4:"/elegance-cars/_next/static/chunks/0370mo-xoqlh7.js"
+5:I[40253,["$3","$4"],"Shell"]
+6:I[39756,["$3","$4"],"default"]
+7:I[37457,["$3","$4"],"default"]
+8:"/elegance-cars/_next/static/chunks/20lsyyi9cmzkp.js"
+9:I[36768,["$3","$4","$8"],"default"]
+12:"/elegance-cars/_next/static/chunks/2q9_g3fo-9_dd.js"
+13:"/elegance-cars/_next/static/chunks/01oz0vxsyjwod.js"
+14:I[94997,["$3","$4","$12","$13"],"CarView"]
+15:I[97367,["$3","$4"],"OutletBoundary"]
+16:"$Sreact.suspense"
+19:"ViewportBoundary"
+1a:I[97367,["$3","$4"],"$19"]
+1b:"MetadataBoundary"
+1c:I[97367,["$3","$4"],"$1b"]
+1d:I[27201,["$3","$4"],"IconMark"]
+:HL["/elegance-cars/_next/static/chunks/360fg5ha8ohjv.css","style"]
+2:["$","style",null,{"children":".wall{display:none!important}"}]
+b:X
+e:X
+e:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"children":["$","$L14","mercedes-e200-amg-line",{"car":{"slug":"mercedes-e200-amg-line","brand":"mercedes","name":"E 200","trim":"AMG Line","year":2023,"km":199857,"ps":160,"origin":"ch","customs":"paid","features":[{"sq":"Ambient light","en":"Ambient lighting"},{"sq":"Kamera","en":"Camera"},{"sq":"Ulëse me nxemje","en":"Heated seats"},{"sq":"Fellne 19” origjinale","en":"Original 19” wheels"},{"sq":"Goma të reja","en":"New tyres"},{"sq":"E servisuar komplet","en":"Fully serviced"}],"photos":["/cars/e200-1.webp","/cars/e200-2.webp","/cars/e200-4.webp","/cars/e200-3.webp"],"post":"https://www.instagram.com/autoelegancecars/p/DgDLaI_iqny/"}}]}],[["$","script","script-0",{"src":"/elegance-cars/_next/static/chunks/2q9_g3fo-9_dd.js","async":true}],["$","script","script-1",{"src":"/elegance-cars/_next/static/chunks/01oz0vxsyjwod.js","async":true}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":"$@18","v":null,"s":"$b"}}]]
+f:[["children",{"s":{"n":"slug","t":"d","k":"mercedes-e200-amg-line","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@10","v":"$e","s":"$b"},"c":"$Q11"}]]
+c:[["children",{"s":"vetura","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/elegance-cars/_next/static/chunks/360fg5ha8ohjv.css","precedence":"next"}],["$","script","script-0",{"src":"/elegance-cars/_next/static/chunks/12zzghlqdi8c5.js","async":true}],["$","script","script-1",{"src":"/elegance-cars/_next/static/chunks/0370mo-xoqlh7.js","async":true}]],["$","html",null,{"lang":"sq","className":"iyTYda_variable","children":["$","body",null,{"children":[["$","noscript",null,{"children":"$2"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"AutoDealer\",\"name\":\"Elegance Cars\",\"telephone\":\"+383 44 52 52 66\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Pestovë\",\"addressLocality\":\"Vushtrri\",\"postalCode\":\"42000\",\"addressCountry\":\"XK\"},\"sameAs\":[\"https://www.instagram.com/autoelegancecars/\"]}"}}],["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","$L9",null,{}],[]]}]}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0c0d10"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Mercedes-Benz E 200 AMG Line | Elegance Cars"}],["$","meta","1",{"name":"description","content":"Mercedes-Benz E 200 AMG Line, viti 2023. Elegance Cars, Pestovë, Vushtrri."}],["$","meta","2",{"property":"og:title","content":"Mercedes-Benz E 200 AMG Line"}],["$","meta","3",{"property":"og:description","content":"Mercedes-Benz E 200 AMG Line, viti 2023. Elegance Cars, Pestovë, Vushtrri."}],["$","meta","4",{"property":"og:image","content":"https://artkelmendi.github.io/elegance-cars/cars/e200-1.webp"}],["$","meta","5",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","6",{"name":"twitter:title","content":"Mercedes-Benz E 200 AMG Line"}],["$","meta","7",{"name":"twitter:description","content":"Mercedes-Benz E 200 AMG Line, viti 2023. Elegance Cars, Pestovë, Vushtrri."}],["$","meta","8",{"name":"twitter:image","content":"https://artkelmendi.github.io/elegance-cars/cars/e200-1.webp"}],["$","link","9",{"rel":"icon","href":"/elegance-cars/icon.svg?icon.2q6v4gyq-9_52.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1d","10",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1e","v":null,"s":"$b"}},"u":"$@1f","b":"1T-UE9i4qtNBtJpTg7tcg"}
+17:null
+b:300
+1f:true
+b:C
+10:"$undefined"
+d:"$undefined"
+a:"$undefined"
+1e:"$undefined"
+18:"$undefined"
