@@ -1,7 +1,7 @@
-:HL["/elegance-cars/_next/static/chunks/360fg5ha8ohjv.css","style"]
+:HL["/elegance-cars/_next/static/chunks/0vg38_5vnsgqi.css","style"]
 :HL["/elegance-cars/_next/static/media/068feab4deafcd0f-s.p.0_kz_z3o_slvt.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/elegance-cars/_next/static/media/db545dba463279ae-s.p.1cp9-4nby68jc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"mercedes-glc-300de","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"vetura","h":262240,"c":"$Q2"}]]
-0:{"b":"1T-UE9i4qtNBtJpTg7tcg","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"rnAHQjQ_sSHQmJLKmoheZ","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

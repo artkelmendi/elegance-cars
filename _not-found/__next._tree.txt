@@ -1,4 +1,4 @@
-:HL["/elegance-cars/_next/static/chunks/360fg5ha8ohjv.css","style"]
+:HL["/elegance-cars/_next/static/chunks/0vg38_5vnsgqi.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"1T-UE9i4qtNBtJpTg7tcg","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"rnAHQjQ_sSHQmJLKmoheZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
